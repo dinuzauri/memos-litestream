@@ -24,7 +24,7 @@ COPY --from=memos_package /usr/local/memos/memos /usr/local/memos/
 
 # Create /var/opt/memos
 RUN mkdir -p /var/opt/memos
-VOLUME /var/opt/memos
+# VOLUME /var/opt/memos
 
 # Copy litestream configuration file
 COPY etc/litestream.yml /etc/litestream.yml
