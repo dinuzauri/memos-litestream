@@ -1,9 +1,13 @@
+retention:
+  enabled: false
+  
+l0-retention: 12h
+l0-retention-check-interval: 12h
+
 snapshot:
   interval: 24h
-  retention: 168h
 
 levels:
-  - interval: 1h
   - interval: 6h
   - interval: 24h
 
@@ -14,3 +18,4 @@ dbs:
       endpoint: $LITESTREAM_REPLICA_ENDPOINT
       force-path-style: true
       sync-interval: 5m
+      validation-interval: 0s
